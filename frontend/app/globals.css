@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --fintech-navy: #0f172a;
+  --fintech-accent: #0ea5e9;
+  --fintech-mint: #34d399;
+  --fintech-amber: #f59e0b;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900 antialiased;
+}
+
+/* PDF viewer canvas */
+.react-pdf__Page__canvas {
+  @apply max-w-full h-auto shadow-md rounded;
+}
+
+.react-pdf__Page {
+  @apply flex justify-center my-4;
+}
+
+/* Confidence badges */
+.confidence-high {
+  @apply bg-emerald-100 text-emerald-800 border border-emerald-300;
+}
+.confidence-amber {
+  @apply bg-amber-100 text-amber-800 border border-amber-300;
+}
+.confidence-low {
+  @apply bg-red-100 text-red-800 border border-red-300;
+}
+
+/* Status badges */
+.status-uploaded { @apply bg-slate-100 text-slate-700; }
+.status-processing { @apply bg-sky-100 text-sky-700 animate-pulse; }
+.status-completed { @apply bg-emerald-100 text-emerald-700; }
+.status-needs_review { @apply bg-amber-100 text-amber-700; }
+.status-failed { @apply bg-red-100 text-red-700; }
